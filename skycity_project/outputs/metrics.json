@@ -1,0 +1,42 @@
+{
+  "comparison": [
+    {
+      "model": "XGBoost",
+      "RMSE": 741.58,
+      "MAE": 553.35,
+      "R2": 0.9829
+    },
+    {
+      "model": "GradientBoostingRegressor",
+      "RMSE": 817.94,
+      "MAE": 637.46,
+      "R2": 0.9792
+    },
+    {
+      "model": "RandomForestRegressor",
+      "RMSE": 1172.28,
+      "MAE": 859.36,
+      "R2": 0.9573
+    },
+    {
+      "model": "LinearRegression",
+      "RMSE": 1895.82,
+      "MAE": 1313.61,
+      "R2": 0.8883
+    }
+  ],
+  "best_model": "XGBoost",
+  "sensitivity_pct_profit_change_per_10pct_input": {
+    "InStoreShare": 2.01,
+    "CommissionRate": 1.14,
+    "GrowthFactor": 0.89,
+    "DeliveryRadiusKM": 0.53,
+    "UE_share": 0.01,
+    "DD_share": 0.0,
+    "SD_share": 0.0,
+    "DeliveryCostPerOrder": 0.0
+  },
+  "n_rows": 1696,
+  "n_features": 32,
+  "target": "TotalNetProfit"
+}
